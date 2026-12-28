@@ -1,0 +1,15 @@
+[component]
+name = "sigmaos-uuidgen"
+version = "0.1.0"
+description = "uuidgen — create a new UUID (util-linux port)"
+kind = "cli_tool"
+status = "implemented"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-uuidgen"
+
+[contract]
+provides = ["uuidgen"]
+depends_on = []
+
+[maturity]
+level = "beta"
