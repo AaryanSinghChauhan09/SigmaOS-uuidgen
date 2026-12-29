@@ -1,4 +1,4 @@
-# AGENTS.md — uuidgen
+# AGENTS.md — SigmaOS-uuidgen
 
 ## Build & Test
 
