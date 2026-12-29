@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-uuidgen
+# SigmaOS-uuidgen
 
 `uuidgen` — create a new UUID. Faithful Rust port of util-linux
 `uuidgen(1)` + libuuid generation semantics (util-linux 2.41.x).
